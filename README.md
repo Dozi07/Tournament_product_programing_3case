@@ -1,22 +1,24 @@
-# Сквозной идентификатор сделок — backend
+# Сквозной идентификатор сделок
 
-Работающий backend локального приложения для импорта FO1/FO2/BO1/BO2, восстановления направленных связей, свёртки сделки до одной строки на Global ID, Data Lineage, аномалий, ручных исправлений и отчёта качества. Backend готов к подключению React через `/api`; актуальный контракт публикуется в `docs/openapi.json`.
+Локальное приложение для импорта FO1/FO2/BO1/BO2, просмотра матрицы Global ID и происхождения связей, разбора аномалий, ручных исправлений и выгрузки CSV.
 
 ## Быстрый запуск
 
 Требуются Docker и Docker Compose.
 
 ```bash
-cp .env.example .env
 docker compose up --build
 ```
 
 После старта:
 
+- Интерфейс: `http://localhost:8000/`
 - Swagger: `http://localhost:8000/docs`
 - OpenAPI: `http://localhost:8000/openapi.json`
 - healthcheck: `http://localhost:8000/health` и `http://localhost:8000/api/v1/health`
 - PostgreSQL: сервис `db`, база `reconciliation`
+
+Compose собирает React и включает его в образ FastAPI. Для первого импорта можно выбрать четыре основные выгрузки из `fixtures/` и при желании добавить `BO1_portfolio.csv` и `BO2_cashflows.csv`. Чтобы переопределить настройки, скопируйте `.env.example` в `.env` и отредактируйте значения.
 
 Оригиналы загруженных файлов и PostgreSQL сохраняются в именованных volumes. `docker compose down` не удаляет данные; удаление volumes выполняется только явной командой пользователя.
 
@@ -81,7 +83,7 @@ alembic downgrade base
 
 ## Frontend
 
-В разработке Vite проксирует `/api` на `http://localhost:8000`. Если существует `frontend/dist`, FastAPI раздаёт его и использует SPA fallback для не-API маршрутов. Отсутствие сборки не мешает API, тестам и OpenAPI.
+В разработке Vite проксирует `/api` на `http://127.0.0.1:8000`. Команды разработки и проверки интерфейса описаны в [frontend/README.md](frontend/README.md).
 
 ## Документы
 
