@@ -1,0 +1,7 @@
+bo1_deal_id,fo2_deal_id,global_id,deal_no,deal_type,leg,account_no,amount,currency,counterparty_name,counterparty_inn,isin,trade_date,report_date,maturity_date
+b1_exact,f2_exact,11111111,D000001,OIL,BUY,ACC-1,100,RUB,Контрагент 1,0012345678,,2024-01-01,2024-01-02,2025-01-01
+b1_round_a,f2_round_a,22222222,D000002,OIL,BUY,ACC-2,50.005,RUB,Контрагент 2,0012345679,,2024-01-02,2024-01-03,2025-01-02
+b1_round_b,f2_round_b,22222222,D000002,OIL,SELL,ACC-2,50.005,RUB,Контрагент 2,0012345679,,2024-01-02,2024-01-03,2025-01-02
+b1_fail_a,f2_fail_a,33333333,D000003,OIL,BUY,ACC-3,50.01,RUB,Контрагент 3,0012345680,,2024-01-03,2024-01-04,2025-01-03
+b1_fail_b,f2_fail_b,33333333,D000003,OIL,SELL,ACC-3,50.01,RUB,Контрагент 3,0012345680,,2024-01-03,2024-01-04,2025-01-03
+b1_orphan,f2_unknown,55555555,D000005,GAS,BUY,ACC-5,50,RUB,Контрагент 5,0012345682,,2024-01-05,2024-01-06,2025-01-05

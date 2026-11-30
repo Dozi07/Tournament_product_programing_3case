@@ -1,0 +1,2 @@
+bo2_deal_id,fo2_deal_id,global_id,deal_no,cashflow_date,cashflow_type,amount,currency,leg
+b2_zero,f2_zero,44444444,D000004,2024-01-05,SETTLE,0,USD,BUY

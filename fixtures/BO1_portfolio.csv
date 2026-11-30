@@ -1,0 +1,3 @@
+bo1_deal_id,portfolio_code,position_type,quantity,price,currency,valuation_date,report_date,deal_type,account_no
+b1_exact,PF-1,LONG,2,50,RUB,2024-01-02,2024-01-02,OIL,ACC-1
+b1_exact,PF-2,LONG,4,25,RUB,2024-01-02,2024-01-02,OIL,ACC-1

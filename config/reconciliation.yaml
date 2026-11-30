@@ -1,0 +1,10 @@
+version: 1.0.0
+routes:
+  bo1: [GOLD, SILVER, COPPER, OIL, GAS, PLATINUM]
+  bo2: [BOND, STRUCT, DERIV, FX]
+currencies: [RUB, USD, EUR, CNY]
+legs: [BUY, SELL]
+tolerances:
+  fo1_to_fo2_two_components: "0.01"
+  default: "0"
+candidate_fields: [global_id, deal_no, counterparty_inn, trade_date, deal_type, leg, amount, currency]

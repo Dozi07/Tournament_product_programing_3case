@@ -1,0 +1,6 @@
+fo1_deal_id,global_id,fo2_ref_id,deal_no,deal_type,amount,currency,trade_date,maturity_date,counterparty_name,counterparty_inn,counterparty_country,counterparty_type,review_date
+f1_exact,GID-11111111,f2_exact,D-000001,OIL,100,RUB,2024-01-01,2025-01-01,Контрагент 1,0012345678,RU,LEGAL,
+f1_round,GID-22222222,f2_round_a,D-000002,OIL,100,RUB,2024-01-02,2025-01-02,Контрагент 2,0012345679,RU,LEGAL,
+f1_fail,GID-33333333,f2_fail_a,D-000003,OIL,100,RUB,2024-01-03,2025-01-03,Контрагент 3,0012345680,RU,LEGAL,
+f1_zero,GID-44444444,f2_zero,D-000004,FX,0,USD,2024-01-04,2025-01-04,Контрагент 4,0012345681,RU,LEGAL,
+f1_missing,GID-55555555,f2_missing_bo,D-000005,GAS,50,RUB,2024-01-05,2025-01-05,Контрагент 5,0012345682,RU,LEGAL,

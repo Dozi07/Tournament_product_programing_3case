@@ -1,0 +1,8 @@
+fo2_deal_id,fo1_deal_id,global_id,deal_no,leg,counterparty_name,counterparty_inn,counterparty_id,group_member,amount,trade_date,maturity_date,amortization_flag,deal_type
+f2_exact,f1_exact,gid:11111111,d000001,BUY,Контрагент 1,0012345678,CP-1,N,100,2024-01-01,2025-01-01,N,OIL
+f2_round_a,f1_round,gid:22222222,d000002,BUY,Контрагент 2,0012345679,CP-2,N,50.005,2024-01-02,2025-01-02,N,OIL
+f2_round_b,f1_round,gid:22222222,d000002,SELL,Контрагент 2,0012345679,CP-2,N,50.005,2024-01-02,2025-01-02,N,OIL
+f2_fail_a,f1_fail,gid:33333333,d000003,BUY,Контрагент 3,0012345680,CP-3,N,50.01,2024-01-03,2025-01-03,N,OIL
+f2_fail_b,f1_fail,gid:33333333,d000003,SELL,Контрагент 3,0012345680,CP-3,N,50.01,2024-01-03,2025-01-03,N,OIL
+f2_zero,f1_zero,gid:44444444,d000004,BUY,Контрагент 4,0012345681,CP-4,N,0,2024-01-04,2025-01-04,N,FX
+f2_missing_bo,f1_missing,gid:55555555,d000005,BUY,Контрагент 5,0012345682,CP-5,N,50,2024-01-05,2025-01-05,N,GAS

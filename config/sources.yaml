@@ -1,0 +1,50 @@
+version: 1
+datasets:
+  fo1:
+    required: true
+    local_id: fo1_deal_id
+    parent_field: null
+    required_columns: [fo1_deal_id, global_id, fo2_ref_id, deal_no, deal_type, amount, currency, trade_date, maturity_date, counterparty_name, counterparty_inn, counterparty_country, counterparty_type, review_date]
+    decimal_fields: [amount]
+    date_fields: [trade_date, maturity_date, review_date]
+    identifier_fields: [fo1_deal_id, fo2_ref_id, counterparty_inn]
+  fo2:
+    required: true
+    local_id: fo2_deal_id
+    parent_field: fo1_deal_id
+    required_columns: [fo2_deal_id, fo1_deal_id, global_id, deal_no, leg, counterparty_name, counterparty_inn, counterparty_id, group_member, amount, trade_date, maturity_date, amortization_flag, deal_type]
+    decimal_fields: [amount]
+    date_fields: [trade_date, maturity_date]
+    identifier_fields: [fo2_deal_id, fo1_deal_id, counterparty_inn, counterparty_id]
+  bo1:
+    required: true
+    local_id: bo1_deal_id
+    parent_field: fo2_deal_id
+    required_columns: [bo1_deal_id, fo2_deal_id, global_id, deal_no, deal_type, leg, account_no, amount, currency, counterparty_name, counterparty_inn, isin, trade_date, report_date, maturity_date]
+    decimal_fields: [amount]
+    date_fields: [trade_date, report_date, maturity_date]
+    identifier_fields: [bo1_deal_id, fo2_deal_id, counterparty_inn, account_no, isin]
+  bo2:
+    required: true
+    local_id: bo2_deal_id
+    parent_field: fo2_deal_id
+    required_columns: [bo2_deal_id, fo2_deal_id, global_id, deal_no, volume_amount, deal_type, leg, account_no, currency, counterparty_name, counterparty_inn, isin, trade_date, report_date, maturity_date]
+    decimal_fields: [volume_amount]
+    date_fields: [trade_date, report_date, maturity_date]
+    identifier_fields: [bo2_deal_id, fo2_deal_id, counterparty_inn, account_no, isin]
+  bo1_portfolio:
+    required: false
+    local_id: null
+    parent_field: bo1_deal_id
+    required_columns: [bo1_deal_id, portfolio_code, position_type, quantity, price, currency, valuation_date, report_date, deal_type, account_no]
+    decimal_fields: [quantity, price]
+    date_fields: [valuation_date, report_date]
+    identifier_fields: [bo1_deal_id, portfolio_code, account_no]
+  bo2_cashflows:
+    required: false
+    local_id: null
+    parent_field: bo2_deal_id
+    required_columns: [bo2_deal_id, fo2_deal_id, global_id, deal_no, cashflow_date, cashflow_type, amount, currency, leg]
+    decimal_fields: [amount]
+    date_fields: [cashflow_date]
+    identifier_fields: [bo2_deal_id, fo2_deal_id]

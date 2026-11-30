@@ -1,0 +1,2 @@
+bo2_deal_id,fo2_deal_id,global_id,deal_no,volume_amount,deal_type,leg,account_no,currency,counterparty_name,counterparty_inn,isin,trade_date,report_date,maturity_date
+b2_zero,f2_zero,44444444,D000004,0,FX,BUY,ACC-4,USD,Контрагент 4,0012345681,,2024-01-04,2024-01-05,2025-01-04
